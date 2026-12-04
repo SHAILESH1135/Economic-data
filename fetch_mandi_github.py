@@ -142,6 +142,15 @@ def main():
             ],
         }
 
+    # HARD FAIL on a dead upstream: an empty payload used to be committed as a
+    # "successful" run, which silently reports latest_date=null downstream. If the
+    # API answered nothing, exit non-zero and write NO files.
+    if not all_data or not latest_date_overall:
+        print(f"ERROR: upstream returned 0 usable commodities (latest_date="
+              f"{latest_date_overall!r}). data.gov.in is likely down or throttling; "
+              f"writing NOTHING and failing the job.", file=sys.stderr)
+        sys.exit(1)
+
     # Output consolidated JSON
     output = {
         "fetched_at": datetime.now(timezone.utc).isoformat(),
