@@ -2,17 +2,23 @@ name: Fetch Mandi Prices Daily
 
 on:
   schedule:
-    # 06:00 UTC = 11:30 IST (after market close, before next open)
-    - cron: '0 6 * * 1-6'  # Mon-Sat
+    # 05:45 UTC = 11:15 IST (bridges the gap to the VM cron at 15:00 UTC)
+    - cron: '45 5 * * 1-6'  # Mon-Sat
+    # second run: 12:30 UTC = 18:00 IST — catches late AGMARKNET uploads
+    - cron: '30 12 * * 1-6'
   workflow_dispatch:  # manual trigger
 
 permissions:
   contents: write
 
+concurrency:
+  group: fetch-mandi
+  cancel-in-progress: false
+
 jobs:
   fetch-mandi:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -34,14 +40,26 @@ jobs:
         run: |
           python3 fetch_mandi_github.py
 
+      - name: Upload data artifact (fallback path for the VM)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mandi-data
+          path: mandi_*.json
+          retention-days: 14
+          if-no-files-found: warn
+
       - name: Commit and push
         run: |
+          set -uo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add mandi_latest.json mandi_spikes.json
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update mandi data $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
-          else
-            echo "No changes to commit"
-          fi
+          added=0
+          for f in mandi_latest.json mandi_summary.json mandi_spikes.json; do
+            if [ -f "$f" ]; then git add "$f"; added=1; else echo "skip missing $f"; fi
+          done
+          if [ "$added" -eq 0 ]; then echo "ERROR: no mandi json produced"; exit 1; fi
+          if git diff --cached --quiet; then echo "No changes to commit"; exit 0; fi
+          git commit -m "chore: update mandi data $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase --autostash origin main || true
+          git push
