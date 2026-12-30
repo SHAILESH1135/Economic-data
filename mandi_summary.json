@@ -1,81 +1,81 @@
 {
-  "fetched_at": "2026-12-30T13:19:59.109924+00:00",
+  "fetched_at": "2026-12-30T19:54:08.325779+00:00",
   "latest_date": "2026-12-30",
   "commodities": {
     "Rice": {
       "arrival_date": "2026-12-30",
-      "markets": 75,
-      "modal_avg": 4846.39,
+      "markets": 85,
+      "modal_avg": 4750.52,
       "modal_min": 2119.12,
       "modal_max": 26000.0
     },
     "Wheat": {
       "arrival_date": "2026-12-30",
-      "markets": 392,
-      "modal_avg": 2799.7,
+      "markets": 424,
+      "modal_avg": 2785.79,
       "modal_min": 2085.0,
       "modal_max": 7600.0
     },
     "Maize": {
       "arrival_date": "2026-12-30",
-      "markets": 275,
-      "modal_avg": 2636.69,
-      "modal_min": 2051.0,
+      "markets": 296,
+      "modal_avg": 2632.11,
+      "modal_min": 2000.0,
       "modal_max": 3700.0
     },
     "Bengal Gram": {
       "arrival_date": "2026-12-30",
-      "markets": 625,
-      "modal_avg": 7838.51,
+      "markets": 686,
+      "modal_avg": 7824.48,
       "modal_min": 2000.0,
       "modal_max": 14800.0
     },
     "Red Gram": {
       "arrival_date": "2026-12-30",
-      "markets": 641,
-      "modal_avg": 8071.26,
-      "modal_min": 1500.0,
+      "markets": 702,
+      "modal_avg": 8038.04,
+      "modal_min": 2000.0,
       "modal_max": 29000.0
     },
     "Green Gram": {
       "arrival_date": "2026-12-30",
-      "markets": 1995,
-      "modal_avg": 6109.91,
+      "markets": 2112,
+      "modal_avg": 6153.55,
       "modal_min": 0.01,
       "modal_max": 45000.0
     },
     "Black Gram": {
       "arrival_date": "2026-12-30",
-      "markets": 633,
-      "modal_avg": 8552.0,
+      "markets": 696,
+      "modal_avg": 8660.83,
       "modal_min": 2000.0,
       "modal_max": 79750.0
     },
     "Gram": {
       "arrival_date": "2026-12-30",
-      "markets": 625,
-      "modal_avg": 7838.51,
+      "markets": 686,
+      "modal_avg": 7824.48,
       "modal_min": 2000.0,
       "modal_max": 14800.0
     },
     "Crude Palm Oil": {
       "arrival_date": "2026-12-30",
-      "markets": 3,
-      "modal_avg": 60111.11,
+      "markets": 4,
+      "modal_avg": 51583.33,
       "modal_min": 17333.33,
       "modal_max": 138000.0
     },
     "Mustard": {
       "arrival_date": "2026-12-30",
-      "markets": 82,
-      "modal_avg": 7624.39,
+      "markets": 90,
+      "modal_avg": 7597.63,
       "modal_min": 4550.0,
       "modal_max": 17333.33
     },
     "Groundnut": {
       "arrival_date": "2026-12-30",
-      "markets": 155,
-      "modal_avg": 7375.23,
+      "markets": 163,
+      "modal_avg": 7364.99,
       "modal_min": 4500.0,
       "modal_max": 10000.0
     },
@@ -88,9 +88,9 @@
     },
     "Soyabean": {
       "arrival_date": "2026-12-30",
-      "markets": 291,
-      "modal_avg": 7320.01,
-      "modal_min": 3500.0,
+      "markets": 308,
+      "modal_avg": 7279.09,
+      "modal_min": 1319.0,
       "modal_max": 11000.0
     },
     "Sugar": {
@@ -102,87 +102,115 @@
     },
     "Cotton": {
       "arrival_date": "2026-12-30",
-      "markets": 191,
-      "modal_avg": 9179.89,
-      "modal_min": 7500.0,
+      "markets": 203,
+      "modal_avg": 9162.29,
+      "modal_min": 6000.0,
       "modal_max": 12500.0
-    },
-    "Onion": {
-      "arrival_date": "2026-12-30",
-      "markets": 672,
-      "modal_avg": 4193.43,
-      "modal_min": 0.01,
-      "modal_max": 15500.0
-    },
-    "Tomato": {
-      "arrival_date": "2026-12-30",
-      "markets": 527,
-      "modal_avg": 1796.77,
-      "modal_min": 0.01,
-      "modal_max": 7900.0
-    },
-    "Potato": {
-      "arrival_date": "2026-12-30",
-      "markets": 613,
-      "modal_avg": 2508.95,
-      "modal_min": 0.01,
-      "modal_max": 7750.0
-    },
-    "Garlic": {
-      "arrival_date": "2026-12-30",
-      "markets": 205,
-      "modal_avg": 16318.89,
-      "modal_min": 1.0,
-      "modal_max": 32500.0
-    },
-    "Ginger": {
-      "arrival_date": "2026-12-30",
-      "markets": 274,
-      "modal_avg": 7129.37,
-      "modal_min": 1500.0,
-      "modal_max": 23800.0
-    },
-    "Turmeric": {
-      "arrival_date": "2026-12-30",
-      "markets": 14,
-      "modal_avg": 13056.79,
-      "modal_min": 2000.0,
-      "modal_max": 25250.0
     },
     "Brinjal": {
       "arrival_date": "2026-12-30",
-      "markets": 512,
-      "modal_avg": 2772.34,
+      "markets": 550,
+      "modal_avg": 2789.85,
       "modal_min": 4.0,
       "modal_max": 18000.0
     },
     "Lemon": {
       "arrival_date": "2026-12-30",
-      "markets": 223,
-      "modal_avg": 8920.16,
+      "markets": 225,
+      "modal_avg": 8893.31,
       "modal_min": 2.62,
       "modal_max": 20000.0
     },
+    "Bhindi(Ladies Finger)": {
+      "arrival_date": "2026-12-30",
+      "markets": 392,
+      "modal_avg": 3502.81,
+      "modal_min": 4.0,
+      "modal_max": 9000.0
+    },
+    "Green Chilli": {
+      "arrival_date": "2026-12-30",
+      "markets": 1519,
+      "modal_avg": 5521.31,
+      "modal_min": 0.01,
+      "modal_max": 45000.0
+    },
+    "Ginger(Green)": {
+      "arrival_date": "2026-12-30",
+      "markets": 1528,
+      "modal_avg": 5525.89,
+      "modal_min": 0.01,
+      "modal_max": 45000.0
+    },
+    "Carrot": {
+      "arrival_date": "2026-12-30",
+      "markets": 355,
+      "modal_avg": 3480.49,
+      "modal_min": 1.01,
+      "modal_max": 8000.0
+    },
+    "Cabbage": {
+      "arrival_date": "2026-12-30",
+      "markets": 418,
+      "modal_avg": 1929.89,
+      "modal_min": 70.0,
+      "modal_max": 7000.0
+    },
+    "Pumpkin": {
+      "arrival_date": "2026-12-30",
+      "markets": 337,
+      "modal_avg": 2009.54,
+      "modal_min": 410.0,
+      "modal_max": 6000.0
+    },
     "Bottle gourd": {
       "arrival_date": "2026-12-30",
-      "markets": 689,
-      "modal_avg": 3229.62,
-      "modal_min": 400.0,
+      "markets": 716,
+      "modal_avg": 3254.56,
+      "modal_min": 85.0,
       "modal_max": 12300.0
     },
     "Bitter gourd": {
       "arrival_date": "2026-12-30",
-      "markets": 689,
-      "modal_avg": 3229.62,
-      "modal_min": 400.0,
+      "markets": 716,
+      "modal_avg": 3254.56,
+      "modal_min": 85.0,
       "modal_max": 12300.0
     },
     "Snakeguard": {
       "arrival_date": "2026-12-30",
-      "markets": 203,
-      "modal_avg": 3087.93,
+      "markets": 212,
+      "modal_avg": 3113.92,
       "modal_min": 1100.0,
       "modal_max": 5400.0
+    },
+    "Cluster beans": {
+      "arrival_date": "2026-12-30",
+      "markets": 647,
+      "modal_avg": 5156.39,
+      "modal_min": 1000.0,
+      "modal_max": 14200.0
+    },
+    "Green Avare(W)": {
+      "arrival_date": "2026-12-30",
+      "markets": 1521,
+      "modal_avg": 5523.13,
+      "modal_min": 0.01,
+      "modal_max": 45000.0
+    },
+    "Banana": {
+      "arrival_date": "2026-12-30",
+      "markets": 604,
+      "modal_avg": 4327.45,
+      "modal_min": 2.0,
+      "modal_max": 11000.0
+    },
+    "Banana - Green": {
+      "arrival_date": "2026-12-30",
+      "markets": 1889,
+      "modal_avg": 5379.31,
+      "modal_min": 0.01,
+      "modal_max": 45000.0
     }
   }
 }
